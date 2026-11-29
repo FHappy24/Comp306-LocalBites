@@ -1,0 +1,728 @@
+{
+  "locations": [
+    {
+      "address": "600 King St W M5V 1M3",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M5V 1M3",
+      "sourceId": "location:001Vo000013Qn6pIAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.644585,
+      "longitude": -79.4
+    },
+    {
+      "address": "2883 Jane St M3N 2J5",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M3N 2J5",
+      "sourceId": "location:001Vo000013Qi3GIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.75174353,
+      "longitude": -79.51593633
+    },
+    {
+      "address": "1236 Danforth Ave M4J 1M6",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M4J 1M6",
+      "sourceId": "location:001Vo000013QhcWIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.68191648,
+      "longitude": -79.33133104
+    },
+    {
+      "address": "2647 Eglinton Ave E M1K 2S2",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M1K 2S2",
+      "sourceId": "location:001Vo000013QkpgIAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.73555379,
+      "longitude": -79.25109309
+    },
+    {
+      "address": "2011 Lawrence Ave W M9N 3V3",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M9N 3V3",
+      "sourceId": "location:001Vo000013QlyWIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.70005696,
+      "longitude": -79.51047585
+    },
+    {
+      "address": "3155 Markham Rd Unit-D1 M1X 0B5",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M1X 0B5",
+      "sourceId": "location:001Vo000013QhuDIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.83225509,
+      "longitude": -79.25032208
+    },
+    {
+      "address": "1728 Kingston Rd M1N 1S9",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M1N 1S9",
+      "sourceId": "location:001Vo000013QlOkIAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.6930517,
+      "longitude": -79.26282332
+    },
+    {
+      "address": "7 Marie Labatte Rd Unit-E1 M3C 0J1",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M3C 0J1",
+      "sourceId": "location:001Vo000013Qo09IAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.73412233,
+      "longitude": -79.34561742
+    },
+    {
+      "address": "6210 Finch Ave W M9V 0A1",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M9V 0A1",
+      "sourceId": "location:001Vo00001ejr8fIAA",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.742596699,
+      "longitude": -79.58968199
+    },
+    {
+      "address": "26 Market St M5E 1M6",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M5E 1M6",
+      "sourceId": "location:001Vo000013PoTSIA0",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.64901,
+      "longitude": -79.372133
+    },
+    {
+      "address": "977 Bloor St W M6H 1L7",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M6H 1L7",
+      "sourceId": "location:001Vo000013QSBkIAO",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.661156,
+      "longitude": -79.42905
+    },
+    {
+      "address": "440 Spadina Ave M5T 2G8",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M5T 2G8",
+      "sourceId": "location:001Vo000013Qn4WIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.656525,
+      "longitude": -79.399704
+    },
+    {
+      "address": "965 Bloor St W M6H 1L7",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M6H 1L7",
+      "sourceId": "location:001Vo00001aLMOUIA4",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.661138095,
+      "longitude": -79.42867518
+    },
+    {
+      "address": "6210 Finch Ave W Unit-101B M9V 0A1",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M9V 0A1",
+      "sourceId": "location:001Vo000013QlwvIAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.74264245,
+      "longitude": -79.58968752
+    },
+    {
+      "address": "383 Spadina Ave M5T 2G6",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M5T 2G6",
+      "sourceId": "location:001Vo000013QmQIIA0",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.65634,
+      "longitude": -79.39914
+    },
+    {
+      "address": "3341 Markham Rd Unit-122 M1X 0A5",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M1X 0A5",
+      "sourceId": "location:001Vo000013QmwdIAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.83564572,
+      "longitude": -79.25044607
+    },
+    {
+      "address": "971 Ossington Ave M6G 3V5",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M6G 3V5",
+      "sourceId": "location:001Vo000013Qkp1IAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.66788,
+      "longitude": -79.42811
+    },
+    {
+      "address": "918 Wilson Ave M3K 1E7",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M3K 1E7",
+      "sourceId": "location:001Vo000013QoNkIAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.73023115,
+      "longitude": -79.46978545
+    },
+    {
+      "address": "620 Vaughan Rd M6C 2R5",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M6C 2R5",
+      "sourceId": "location:001Vo000013QCDhIAO",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.69205651,
+      "longitude": -79.44025615
+    },
+    {
+      "address": "225 Front St W M5V 2X3",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M5V 2X3",
+      "sourceId": "location:001Vo000013QlBiIAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.64472,
+      "longitude": -79.38516
+    },
+    {
+      "address": "4700 Dufferin St Unit-2 M3H 5S7",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M3H 5S7",
+      "sourceId": "location:001Vo000013QkHnIAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.77549671,
+      "longitude": -79.46956317
+    },
+    {
+      "address": "1871 O'Connor Dr M4A 1X1",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M4A 1X1",
+      "sourceId": "location:001Vo000013QjdPIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.72198563,
+      "longitude": -79.30349182
+    },
+    {
+      "address": "488 College St M6G 1A4",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M6G 1A4",
+      "sourceId": "location:001Vo000013QnDrIAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.656235,
+      "longitude": -79.40954
+    },
+    {
+      "address": "1180 Bloor St W M6H 1N1",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M6H 1N1",
+      "sourceId": "location:001Vo000013Qg6OIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.659534,
+      "longitude": -79.43743
+    },
+    {
+      "address": "1115 Bloor St W Unit-4 M6H 1M7",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M6H 1M7",
+      "sourceId": "location:001Vo000013QhDIIA0",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.65993,
+      "longitude": -79.43477
+    },
+    {
+      "address": "3300 Dufferin St M6A 2T5",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M6A 2T5",
+      "sourceId": "location:001Vo00001U5MapIAF",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.721455033,
+      "longitude": -79.45690265
+    },
+    {
+      "address": "849 Albion Rd M9V 1A3",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M9V 1A3",
+      "sourceId": "location:001Vo000013QlxJIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.73450735,
+      "longitude": -79.56010063
+    },
+    {
+      "address": "796 Sheppard Ave E M2K 1C3",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M2K 1C3",
+      "sourceId": "location:001Vo000013QgQMIA0",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.76984142,
+      "longitude": -79.37465392
+    },
+    {
+      "address": "2848 Dundas St W M6P 1Y7",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M6P 1Y7",
+      "sourceId": "location:001Vo00001S8QSvIAN",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.665631847,
+      "longitude": -79.46434648
+    },
+    {
+      "address": "377 Albion Rd M9W 3P4",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M9W 3P4",
+      "sourceId": "location:001Vo000013QlO7IAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/",
+      "latitude": 43.72543933,
+      "longitude": -79.55153253
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "ANEJO RESTAURANT",
+      "locationId": "location:001Vo000013Qn6pIAC",
+      "phone": "4168628226",
+      "sourceId": "restaurant:001Vo000013Qn6pIAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "AG RESTAURANT",
+      "locationId": "location:001Vo000013Qi3GIAS",
+      "phone": "4166386101",
+      "sourceId": "restaurant:001Vo000013Qi3GIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "ASMERA BAR AND RESTAURANT",
+      "locationId": "location:001Vo000013QhcWIAS",
+      "phone": "6475330931",
+      "sourceId": "restaurant:001Vo000013QhcWIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "ANGIE'S RESTAURANT",
+      "locationId": "location:001Vo000013QkpgIAC",
+      "phone": "4162661261",
+      "sourceId": "restaurant:001Vo000013QkpgIAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "BAKERY & RESTAURANT EL QUETZAL",
+      "locationId": "location:001Vo000013QlyWIAS",
+      "phone": "4162454982",
+      "sourceId": "restaurant:001Vo000013QlyWIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "A & W RESTAURANT",
+      "locationId": "location:001Vo000013QhuDIAS",
+      "phone": "4163961313",
+      "sourceId": "restaurant:001Vo000013QhuDIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "ANDREW'S PLACE BAR & RESTAURANT",
+      "locationId": "location:001Vo000013QlOkIAK",
+      "phone": "6473156426",
+      "sourceId": "restaurant:001Vo000013QlOkIAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "ANEJO RESTAURANT",
+      "locationId": "location:001Vo000013Qo09IAC",
+      "phone": "6472825355",
+      "sourceId": "restaurant:001Vo000013Qo09IAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "876 Jamrock Restaurant",
+      "locationId": "location:001Vo00001ejr8fIAA",
+      "phone": "6477818033",
+      "sourceId": "restaurant:001Vo00001ejr8fIAA",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "ANEJO RESTAURANT",
+      "locationId": "location:001Vo000013PoTSIA0",
+      "phone": "4378875049",
+      "sourceId": "restaurant:001Vo000013PoTSIA0",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "AFRICAN PALACE RESTAURANT",
+      "locationId": "location:001Vo000013QSBkIAO",
+      "phone": "4165390251",
+      "sourceId": "restaurant:001Vo000013QSBkIAO",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "A SZECHUAN RESTAURANT",
+      "locationId": "location:001Vo000013Qn4WIAS",
+      "phone": "4169228889",
+      "sourceId": "restaurant:001Vo000013Qn4WIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "Arada Bar & Restaurant",
+      "locationId": "location:001Vo00001aLMOUIA4",
+      "phone": "4165165535",
+      "sourceId": "restaurant:001Vo00001aLMOUIA4",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "876 JAMROCK RESTAURANT",
+      "locationId": "location:001Vo000013QlwvIAC",
+      "phone": "6474794204",
+      "sourceId": "restaurant:001Vo000013QlwvIAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "ANH DAO RESTAURANT",
+      "locationId": "location:001Vo000013QmQIIA0",
+      "phone": "4165984514",
+      "sourceId": "restaurant:001Vo000013QmQIIA0",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "Apple Spice Restaurant",
+      "locationId": "location:001Vo000013QmwdIAC",
+      "phone": "4163213456",
+      "sourceId": "restaurant:001Vo000013QmwdIAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "ACTINOLITE RESTAURANT",
+      "locationId": "location:001Vo000013Qkp1IAC",
+      "phone": "4169628943",
+      "sourceId": "restaurant:001Vo000013Qkp1IAC",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "1976 KITCHEN & BAR RESTAURANT",
+      "locationId": "location:001Vo000013QoNkIAK",
+      "phone": "4388333057",
+      "sourceId": "restaurant:001Vo000013QoNkIAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "ALWAYS FRESH RESTAURANT",
+      "locationId": "location:001Vo000013QCDhIAO",
+      "phone": "4164100880",
+      "sourceId": "restaurant:001Vo000013QCDhIAO",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "AZURE RESTAURANT & BAR / INTERCONTINENTAL HOTEL",
+      "locationId": "location:001Vo000013QlBiIAK",
+      "phone": "4165978161",
+      "sourceId": "restaurant:001Vo000013QlBiIAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "AMULET RESTAURANT AND BANQUET HALL",
+      "locationId": "location:001Vo000013QkHnIAK",
+      "phone": "4166637820",
+      "sourceId": "restaurant:001Vo000013QkHnIAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "# HASHTAG INDIA RESTAURANT",
+      "locationId": "location:001Vo000013QjdPIAS",
+      "phone": "4167522786",
+      "sourceId": "restaurant:001Vo000013QjdPIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "ALICE RESTAURANT & BAR",
+      "locationId": "location:001Vo000013QnDrIAK",
+      "phone": "6476937730",
+      "sourceId": "restaurant:001Vo000013QnDrIAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "AFRICAN DELIGHT CAFE & RESTAURANT",
+      "locationId": "location:001Vo000013Qg6OIAS",
+      "phone": "4165374063",
+      "sourceId": "restaurant:001Vo000013Qg6OIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "A & W RESTAURANT",
+      "locationId": "location:001Vo000013QhDIIA0",
+      "phone": "6479570474",
+      "sourceId": "restaurant:001Vo000013QhDIIA0",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "Accra Restaurant INC",
+      "locationId": "location:001Vo00001U5MapIAF",
+      "phone": "0000000000",
+      "sourceId": "restaurant:001Vo00001U5MapIAF",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "AFRO CONTINENTAL RESTAURANT",
+      "locationId": "location:001Vo000013QlxJIAS",
+      "phone": "4165196740",
+      "sourceId": "restaurant:001Vo000013QlxJIAS",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "A SUNSHINE RESTAURANT",
+      "locationId": "location:001Vo000013QgQMIA0",
+      "phone": "6479934925",
+      "sourceId": "restaurant:001Vo000013QgQMIA0",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "ACAPULCO MEXICAN RESTAURANT",
+      "locationId": "location:001Vo00001S8QSvIAN",
+      "phone": "4167691636",
+      "sourceId": "restaurant:001Vo00001S8QSvIAN",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "name": "AL-ARUBA RESTAURANT",
+      "locationId": "location:001Vo000013QlO7IAK",
+      "phone": "4167464089",
+      "sourceId": "restaurant:001Vo000013QlO7IAK",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    }
+  ],
+  "inspections": [
+    {
+      "restaurantId": "restaurant:001Vo000013Qn6pIAC",
+      "inspectionDate": "2026-07-08",
+      "status": "Pass",
+      "sourceId": "inspection:971f287fa1fd14e7adb0fcc9d21f065c",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013Qi3GIAS",
+      "inspectionDate": "2026-07-02",
+      "status": "Pass",
+      "sourceId": "inspection:2b79f072a8b5b195ce1a3b71080f6fe6",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QhcWIAS",
+      "inspectionDate": "2026-06-26",
+      "status": "Pass",
+      "sourceId": "inspection:8facac0cb2e6df860004f6cf909b3c9e",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QkpgIAC",
+      "inspectionDate": "2026-06-22",
+      "status": "Pass",
+      "sourceId": "inspection:a5d824d9de3eb1d597926257c3996a33",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QlyWIAS",
+      "inspectionDate": "2026-06-19",
+      "status": "Pass",
+      "sourceId": "inspection:c6c0ec6219eb4c5d82fb954fbd881745",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QhuDIAS",
+      "inspectionDate": "2026-06-17",
+      "status": "Pass",
+      "sourceId": "inspection:c68ccf4ecfbd63daf07549693e797e27",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QlOkIAK",
+      "inspectionDate": "2026-06-15",
+      "status": "Pass",
+      "sourceId": "inspection:6ddc614692dd791c7dc745aef9128397",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013Qo09IAC",
+      "inspectionDate": "2026-06-11",
+      "status": "Pass",
+      "sourceId": "inspection:48c803697fdca59e1af6f8c455dc871c",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo00001ejr8fIAA",
+      "inspectionDate": "2026-06-11",
+      "status": "Pass",
+      "sourceId": "inspection:1bdfa234b3d39fdbb88da982cbab75ff",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013PoTSIA0",
+      "inspectionDate": "2026-06-03",
+      "status": "Pass",
+      "sourceId": "inspection:f343924803f79211e9ad502cd76993ab",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QSBkIAO",
+      "inspectionDate": "2026-05-19",
+      "status": "Pass",
+      "sourceId": "inspection:8d340d1e4fef9a5e7017ffbca21afaf9",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013Qn4WIAS",
+      "inspectionDate": "2026-05-19",
+      "status": "Pass",
+      "sourceId": "inspection:91dd927bc2cabc179aacd20d46f1920b",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo00001aLMOUIA4",
+      "inspectionDate": "2026-05-15",
+      "status": "Pass",
+      "sourceId": "inspection:83c3fab4fc709c1be4a6229f9098ed31",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QlwvIAC",
+      "inspectionDate": "2026-05-12",
+      "status": "Pass",
+      "sourceId": "inspection:859534f783ef3897cb10689b139fad17",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QmQIIA0",
+      "inspectionDate": "2026-05-11",
+      "status": "Pass",
+      "sourceId": "inspection:c442b46fc5c7e5403bd8e1330f54832d",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QmwdIAC",
+      "inspectionDate": "2026-05-06",
+      "status": "Pass",
+      "sourceId": "inspection:710834d1744f7a2f365bc80e427fa7fc",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013Qkp1IAC",
+      "inspectionDate": "2026-04-30",
+      "status": "Pass",
+      "sourceId": "inspection:65b251f962f0ca9b230d10dc586fe99e",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QoNkIAK",
+      "inspectionDate": "2026-04-27",
+      "status": "Pass",
+      "sourceId": "inspection:0a6dc112f2151e2335fdf680884ca963",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QCDhIAO",
+      "inspectionDate": "2026-04-24",
+      "status": "Pass",
+      "sourceId": "inspection:0e605987bd2c4bd83d8ec7d0dc9fb05b",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QlBiIAK",
+      "inspectionDate": "2026-04-23",
+      "status": "Pass",
+      "sourceId": "inspection:9f956ef79b31b29d6306dbcdbc071bde",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QkHnIAK",
+      "inspectionDate": "2026-04-23",
+      "status": "Pass",
+      "sourceId": "inspection:908e5d9c06ff10a49c11a1e61aba2f6e",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QjdPIAS",
+      "inspectionDate": "2026-04-21",
+      "status": "Pass",
+      "sourceId": "inspection:0e2432862e567ea16f7020ed88c7776c",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QnDrIAK",
+      "inspectionDate": "2026-04-17",
+      "status": "Pass",
+      "sourceId": "inspection:6e4ec2e544a8a2eac8a38782c921feb5",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013Qg6OIAS",
+      "inspectionDate": "2026-04-13",
+      "status": "Pass",
+      "sourceId": "inspection:2c1c0baa3ffdc17b3276061badf55d28",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QhDIIA0",
+      "inspectionDate": "2026-04-13",
+      "status": "Pass",
+      "sourceId": "inspection:1188106e057baf7bab4eefff7a361b13",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo00001U5MapIAF",
+      "inspectionDate": "2026-04-10",
+      "status": "Pass",
+      "sourceId": "inspection:9bdd0c8eff4ba5a891bed9b6dbd78285",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QlxJIAS",
+      "inspectionDate": "2026-04-09",
+      "status": "Pass",
+      "sourceId": "inspection:c99bfa8ef107f1c155ee538c4534337f",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QgQMIA0",
+      "inspectionDate": "2026-04-01",
+      "status": "Pass",
+      "sourceId": "inspection:29f0f818851518105bad3b3a02ae160f",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo00001S8QSvIAN",
+      "inspectionDate": "2026-03-31",
+      "status": "Pass",
+      "sourceId": "inspection:f5bc1febec240e28d07aebca9839ceda",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    },
+    {
+      "restaurantId": "restaurant:001Vo000013QlO7IAK",
+      "inspectionDate": "2026-03-30",
+      "status": "Pass",
+      "sourceId": "inspection:ea2b3225150f2ce5ae7a58afc874d33c",
+      "sourceUrl": "https://open.toronto.ca/dataset/dinesafe/"
+    }
+  ]
+}

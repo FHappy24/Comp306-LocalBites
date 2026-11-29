@@ -1,0 +1,4 @@
+locations: 30 created, 0 already present
+restaurants: 30 created, 0 already present
+inspections: 30 created, 0 already present
+Seed completed. Read the dataset attribution in data/README.md.
